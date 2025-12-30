@@ -1,0 +1,235 @@
+/* ===== VARIABLES ===== */
+:root {
+    --primary: #1eff69;
+    --dark: #000000;
+    --light: #ffffff;
+    --white: #ffffff;
+    --radius: 10px;
+}
+.img{
+    width: 180px;
+    height: 180px;
+}
+
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    color: #000000;
+    line-height: 1.6;
+    background-color: var(--white);
+    background: linear-gradient(to right,#1e90ff, #3ddf78);
+}
+img{
+    border: 3px solid #3700fc;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(rgb(61, 146, 199), rgb(61, 201, 61), blue, alpha);
+}
+/* ===== HEADER ===== */
+.header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: var(--dark);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    z-index: 1000;
+}
+
+.logo {
+    color: var(--white);
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* ===== NAVBAR ===== */
+.navbar a {
+    color: var(--white);
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 8px 15px;
+    border-radius: var(--radius);
+    transition: background 0.3s, color 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background: var(--primary);
+}
+
+/* ===== MENU MOBILE ===== */
+.menu-toggle {
+    display: none;
+    color: rgb(11, 158, 45);
+    font-size: 26px;
+    cursor: pointer;
+}
+
+/* ===== HERO ===== */
+.hero {
+    height: 100vh;
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+       url("https://picsum.photos/1200/800");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: rgb(252, 252, 252);
+}
+
+.hero h1 {
+    font-size: 48px;
+}
+
+.hero p {
+    margin: 15px 0;
+}
+
+/* ===== BUTTON ===== */
+.btn {
+    padding: 12px 30px;
+    background: var(--primary);
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(162, 11, 11, 0.3);
+}
+
+/* ===== SECTIONS ===== */
+.section {
+    padding: 100px 40px;
+    text-align: center;
+}
+
+.bg-light {
+    background: var(--light);
+}
+
+.bg-dark {
+    background: var(--dark);
+    color: white;
+}
+
+/* ===== TABS ===== */
+.tabs {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.tab {
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    background: #ddd;
+}
+
+.tab.active {
+    background: var(--primary);
+    color: white;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+/* ===== SKILLS GRID ===== */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+}
+
+.skills-grid span {
+    background: var(--primary);
+    color: white;
+    padding: 15px;
+    border-radius: var(--radius);
+}
+
+/* ===== PROJECTS ===== */
+.projects {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: rgb(255, 255, 255);
+    width: 280px;
+    padding: 20px;
+    border-radius: var(--radius);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+/* ===== FORM ===== */
+.contact-form {
+    max-width: 500px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-form input,
+.contact-form textarea {
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: var(--radius);
+    border: none;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+    background: #75bb05;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 15px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .navbar {
+        display: none;
+        flex-direction: column;
+        background: var(--dark);
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+    }
+
+    .navbar.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
